@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "86874397326",
+    "project_id": "vetplayas-a737e",
+    "storage_bucket": "vetplayas-a737e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86874397326:android:aa369c9f584d7f122ac7df",
+        "android_client_info": {
+          "package_name": "com.vetplays.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVqI7O0mkqG_VtOfGAk0RzEuUQvMOYPrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
